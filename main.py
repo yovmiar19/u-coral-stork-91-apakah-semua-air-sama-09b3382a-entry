@@ -6,7 +6,7 @@ Writes exactly one line of Indonesian text to /output/entry.txt.
 The line answers whether all water is the same, and why.
 """
 
-LINE = "Ya, semua air sama — sama-sama H2O; bedanya cuma label, dan label itulah yang bikin air keran seharga kopi susu."
+LINE = "Tidak. Air kobokan dan air minum kimianya sama, tapi cuma satu yang berani kamu sodorkan ke calon mertua."
 
 
 def main():

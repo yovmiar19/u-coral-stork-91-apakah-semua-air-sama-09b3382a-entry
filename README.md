@@ -11,7 +11,7 @@ Entry for the make.fun bounty
 `main.py` writes exactly one line of Indonesian text to `/output/entry.txt` —
 a one-line answer to whether all water is the same, and why:
 
-> Ya, semua air sama — sama-sama H2O; bedanya cuma label, dan label itulah yang bikin air keran seharga kopi susu.
+> Tidak. Air kobokan dan air minum kimianya sama, tapi cuma satu yang berani kamu sodorkan ke calon mertua.
 
 Run it with:
 
